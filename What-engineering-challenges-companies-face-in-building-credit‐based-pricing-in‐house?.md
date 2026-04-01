@@ -71,7 +71,7 @@ This config must support:
 Credits aren’t just counters. You need a full credit accounting model:
 <img width="1023" alt="Screenshot 2025-06-07 at 6 43 31 PM" src="https://github.com/user-attachments/assets/ebda7954-77f6-451d-a33e-e6533d55d862" />
 
-This typically results in a ledger system which is ****a table that stores every credit debit, refill, refund, and expiry event with timestamps and metadata. You’ll want this ledger to be immutable, versioned, and eventually auditable.
+This typically results in a ledger system which is ****a table that stores every credit debit, refill, refund, and expiry event with timestamps and metadata. You’ll want this ledger to be immutable, versioned, and eventually auditable. 
 ![image](https://github.com/user-attachments/assets/6914b287-275a-4474-b41a-0ce07a95b0b9)
 
 ### Decide how to meter usage and trigger credit deductions

@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body>
 <p>AI companies face a billing challenge that traditional SaaS never had to solve. A single API call to an LLM can cost fractions of a cent or several dollars depending on the model, the token count, and the prompt complexity. Voice AI platforms bill by the minute. Image generation services charge per render. The old "pick a tier and pay monthly" approach simply does not map to how AI products are consumed.</p>
-<p>This guide walks through the most common pricing patterns used in production today, explains when each one fits, and shows how to implement every pattern in Flexprice with working API calls sourced directly from the Flexprice documentation and API reference.</p>
+<p>This guide walks through the [most common pricing patterns] (https://flexprice.io/blog/credit-based-pricing-vs-usage-based-pricing)used in production today, explains when each one fits, and shows how to implement every pattern in Flexprice with working API calls sourced directly from the Flexprice documentation and API reference.</p>
 <h2>1. Per-Token Billing (LLM APIs)</h2>
 <p>Per-token billing is the standard for large language model providers. Every request generates a measurable number of input and output tokens, and the customer pays based on that volume. OpenAI, Anthropic, and Cohere all use variations of this model.</p>
 <p>The core idea is straightforward: ingest a usage event for every API call, attach the token count as a property, and let a meter aggregate the total.</p>
